@@ -8,7 +8,7 @@
   height: 530px;
   margin: 0 auto;
   border: 1px solid black;
-  background: url('../images/start-screen.png');
+  background: url('../images/start-screen.png') no-repeat center / 100% 100%;
   position: relative;
 }
 
@@ -17,7 +17,7 @@
   height: 480px;
   margin: 0 auto;
   border: 1px solid black;
-  background: url('../images/bg.png');
+  background: url('../images/bg.png') no-repeat center / cover;
   position: relative;
   overflow: hidden;
   display: none;
@@ -28,7 +28,7 @@
   height: 480px;
   border: 1px solid black;
   border-top: none;
-  background: url('../images/bg.png');
+  background: url('../images/bg.png') no-repeat center / cover;
   display: none;
   margin: 0 auto;
 }
@@ -252,14 +252,17 @@
   position: relative;
   overflow: hidden;
   display: none;
-  background: url('../images/bg.png');
+  background: url('../images/bg.png') no-repeat center / cover;
 }
 
 .start-btn {
   width: 200px;
   height: 50px;
   color: #ffffff;
-  background: url('../images/start-btn.png');
+  background: url('../images/start-btn.png') no-repeat center / 100% 100%;
+  box-sizing: border-box;
+  padding: 0;
+  cursor: pointer;
   position: absolute;
   bottom: 100px;
   left: 252px;
@@ -269,7 +272,10 @@
 .editor-btn {
   width: 200px;
   height: 50px;
-  background: url('../images/editor-btn.png');
+  background: url('../images/editor-btn.png') no-repeat center / 100% 100%;
+  box-sizing: border-box;
+  padding: 0;
+  cursor: pointer;
   position: absolute;
   bottom: 100px;
   left: 530px;
@@ -280,7 +286,10 @@
 .created-btn {
   width: 200px;
   height: 50px;
-  background: url('../images/saved-btn.png');
+  background: url('../images/saved-btn.png') no-repeat center / 100% 100%;
+  box-sizing: border-box;
+  padding: 0;
+  cursor: pointer;
   position: absolute;
   bottom: 100px;
   left: 810px;
@@ -291,7 +300,10 @@
 .back-btn {
   width: 200px;
   height: 50px;
-  background: url('../images/back-btn.png');
+  background: url('../images/back-btn.png') no-repeat center / 100% 100%;
+  box-sizing: border-box;
+  padding: 0;
+  cursor: pointer;
   color: #ffffff;
   border: 2px solid black;
   margin: 10px;
@@ -352,4 +364,16 @@
 
 .fb-comments {
   margin: 0 auto;
+}
+
+/* fit-to-window scaling (see js/FitScreen.js) */
+html,
+body {
+  overflow-x: hidden;
+}
+
+.main-wrapper {
+  width: 1282px;
+  margin: 0;
+  transform-origin: top left;
 }
